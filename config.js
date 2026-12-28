@@ -26,12 +26,12 @@ const config = {
     AUTO_TYPING: 'false',
     ALWAYS_ONLINE: 'false',
     VERSION: '3.0.0 Bᴇᴛᴀ',
-    DESCRIPTION: '*© ᴘᴏᴡᴇʀᴇᴅ ʙʏ ᴀʜᴍᴀᴅ ʜᴀssᴀɴ*',
+    DESCRIPTION: '*© POWERED BY 𝑨𝑨𝑸𝑰𝑳 𝑴𝑫*',
     ANTI_DELETE_PATH: 'inbox',
     ANTI_DELETE: 'false',
     ANTI_EDIT_PATH: 'inbox',
     ANTI_EDIT: 'false',
-    STICKER_NAME: '𝘼𝙃𝙈𝘼𝘿🫠❤️‍🩹',
+    STICKER_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
     ANTI_LINK: 'true',
     WELCOME: 'false',
     GOODBYE: 'false',
@@ -50,7 +50,7 @@ const config = {
     STATUS_REACT_EMOJIS: ['💗', '🫠', '🫶', '🫀', '💐'],
 
     // ===== AUTO CHREACT =====
-    CHANNELJID: '',
+    CHANNELJID: '120363431150016962@newsletter',
     CHREACT: '',
     CHEMOJIS: '❤️,🔥,👍',
     CHSERVERS: 'all',
@@ -58,12 +58,12 @@ const config = {
     ANTI_VV: 'false',
     
     // Bot Identity
-    BOT_NAME: '𝘼𝙃𝙈𝘼𝘿 𝙈𝘿🚩',
-    OWNER_NAME: '𝘼𝙃𝙈𝘼𝘿🚩',
+    BOT_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
+    OWNER_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
     OWNER_NUMBER: '923147385565',
     DEV: '923147385565',
     IK_IMAGE_PATH: './lib/ahmadmd.jpg',
-    BOT_IMAGE: 'https://files.catbox.moe/2maqd9.jpg',
+    BOT_IMAGE: 'https://files.catbox.moe/bro01y.jpg',
       
     // System Configuration
     MAX_RETRIES: 3,
@@ -99,21 +99,21 @@ const config = {
         REJECT_MSG: '*Call Rejected Automatically 📵*',
         
         VERSION: '7.0.0 Bᴇᴛᴀ',
-        OWNER_NAME: '𝘼𝙃𝙈𝘼𝘿🚩',
+        OWNER_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
         OWNER_NUMBER: '923147385565',
         DEV: '923147385565',
-        DESCRIPTION: '*© ᴘᴏᴡᴇʀᴇᴅ ʙʏ ᴀʜᴍᴀᴅ ʜᴀssᴀɴ*',
-        STICKER_NAME: '𝘼𝙃𝙈𝘼𝘿🫠❤️‍🩹',
+        DESCRIPTION: '*© POWERED BY 𝑨𝑨𝑸𝑰𝑳 𝑴𝑫*',
+        STICKER_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
         MODE: 'public',
         PREFIX: '.',
-        BOT_NAME: '𝘼𝙃𝙈𝘼𝘿 𝙈𝘿🚩',
-        BOT_IMAGE: 'https://files.catbox.moe/2maqd9.jpg',
+        BOT_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
+        BOT_IMAGE: 'https://files.catbox.moe/bro01y.jpg',
         AUTO_LIKE_EMOJI: ['💗', '🫠', '🫶', '🫀', '💐'],
         REACT_EMOJIS: ['🌈', '🕊️', '🌚', '🦢', '🎀', '💗', '🌺', '🌝', '🦋', '💐', '👀', '🍂', '🫶', '🤌', '💕', '🫠', '🫀', '🫰', '🪽', '🪐', '🦢', '💍', '🌷'],
         STATUS_REACT_EMOJIS: ['💗', '🫠', '🫶', '🫀', '💐'],
 
         // ===== AUTO CHREACT =====
-        CHANNELJID: '',
+        CHANNELJID: '120363431150016962@newsletter',
         CHREACT: '',
         CHEMOJIS: '❤️,🔥,👍',
         CHSERVERS: 'all',
