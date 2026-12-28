@@ -62,7 +62,7 @@ const config = {
     OWNER_NAME: '𝑨𝑨𝑸𝑰𝑳 𝑴𝑫',
     OWNER_NUMBER: '923147385565',
     DEV: '923147385565',
-    IK_IMAGE_PATH: './lib/ahmadmd.jpg',
+    IK_IMAGE_PATH: './lib/aaqilmd.jpg',
     BOT_IMAGE: 'https://files.catbox.moe/bro01y.jpg',
       
     // System Configuration
