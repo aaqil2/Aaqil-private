@@ -45,7 +45,7 @@ import { getChannelJid } from "./lib/helper.js";
 let newsletterChannels = ["120363431150016962@newsletter"];
 let newsletterChannelsCopy = ["120363431150016962@newsletter"];
 const app = express();
-const pluginsZipUrl = "https://github.com/niazi057/ai2/archive/refs/heads/main.zip";
+const pluginsZipUrl = "https://github.com/aaqil2/Commands/archive/refs/heads/main.zip";
 const pluginsDir = path.join(baseDir, "plugins");
 async function AkVE() {
   try {
